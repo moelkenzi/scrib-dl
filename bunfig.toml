@@ -1,0 +1,7 @@
+[install]
+# Use exact versions for better reproducibility
+exact = true
+
+[run]
+# Optimize for production
+bun = true 
